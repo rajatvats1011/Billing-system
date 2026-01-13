@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <div class="bill" id="printArea">
+        <h2>Pandit ji Food card</h2>
+        <p>Near Bhopa pul,Muzaffarnagar</p>
+        <hr>
+        <p>
+            Bill no: <span>101</span> <br>
+            Date : <span id="date"></span>
+          </p>
+
+          <hr>
+          <table>
+            <thead>
+                <tr>
+                <th>Item</th>
+                <th>Qty</th>
+                <th>Amt</th>
+                </tr>
+            </thead>
+            <tbody id="billItems"></tbody>
+            
+          </table>
+          <hr>
+
+          <p>Sub Total : <span id="subtotal">0</span></p>
+          <p>GST (18%) : <span id="gst">0</span></p>
+          <h3>Total : <span id="grandTotal">0</span></h3>
+
+          <hr>
+
+          <p class="center">Thank you ! Visit Again 😊</p>
+
+    </div>
+
+    <div class="input-text">
+        <select name="" id="Item" onchange="setPrice()">
+            <option value="">---- Select Item ----</option>
+            <option value="Rajma_chawal">Rajma Chawal</option>
+            <option value="Kadhi_chawal">Kadhi Chawal</option>
+            <option value="Briyani">Briyani</option>
+            <option value="Aloo_Khasta">Aloo Khasta</option>
+        </select>
+
+        <input type="number" id="Qty" placeholder="Quantity" value="1">
+        <input type="number" id="Amt" placeholder="Amount" readonly>
+
+        <button onclick="addItem()">Add</button>
+        <button onclick="printbill()">Print</button>
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
